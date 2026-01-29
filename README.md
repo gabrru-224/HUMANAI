@@ -26,8 +26,8 @@ A Streamlit application that allows users to chat with any website content using
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-link>
-   cd <folder-name>
+   git clone https://github.com/gabrru-224/HUMANAI.git
+   cd HUMANAI
 
 2. **Install Dependencies:**
    ```bash
